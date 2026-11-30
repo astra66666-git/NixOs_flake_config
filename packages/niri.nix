@@ -8,8 +8,15 @@
     ];
   };
   environment.systemPackages = with pkgs; [
+	  git
+	  wget
+	  curl
+	  nano
+	  brightnessctl
     foot
     xwayland-satellite
     wl-clipboard
+  	apparmor-utils
+	  apparmor-bin-utils
   ];
 }
