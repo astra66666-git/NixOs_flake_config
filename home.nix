@@ -2,7 +2,7 @@
 {
   home.username = "astra";
   home.homeDirectory = "/home/astra";
-  home.stateVersion = "25.05";
+  home.stateVersion = "26.05";
   programs.git.enable = true;
   programs.bash = {
     enable = true;
