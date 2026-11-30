@@ -18,7 +18,6 @@
         ./hardware-configuration.nix
         ./modules/configuration.nix
         ./packages/application.nix
-        ./packages/development.nix
         ./packages/niri.nix
 
         home-manager.nixosModules.home-manager
