@@ -18,5 +18,11 @@
     libreoffice-fresh
     hunspell
     hunspellDicts.en_US
+	git
+	wget
+	curl
+	nano
+  	apparmor-utils
+	apparmor-bin-utils
   ];
 }
